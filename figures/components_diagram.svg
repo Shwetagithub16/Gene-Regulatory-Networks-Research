@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 512" width="1000" height="512" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <title id="t">How the components of a gene regulatory network work together</title>
+  <desc id="d">A signal activates a transcription factor, helped by co-factors. The transcription factor attaches to an enhancer or promoter next to a target gene. The gene is copied into RNA and then made into a protein. Regulatory RNAs turn the RNA copy down. The protein can feed back and control the transcription factor.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#1A1A1A"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 1 L9 5 L0 9 z" fill="#B4442E"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="512" fill="#FAF9F6"/>
+
+
+  <!-- Co-factors -->
+  <rect x="280" y="32" width="200" height="56" rx="8" fill="#FFFFFF" stroke="#C9C6BE" stroke-width="1"/>
+  <text x="380" y="56" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="middle">Co-factors</text>
+  <text x="380" y="74" font-size="11" fill="#5A5750" text-anchor="middle">helper proteins</text>
+  <line x1="380" y1="88" x2="380" y2="140" stroke="#1A1A1A" stroke-width="1" marker-end="url(#arrow)"/>
+
+  <!-- Signal -->
+  <rect x="40" y="140" width="160" height="72" rx="8" fill="#FFFFFF" stroke="#C9C6BE" stroke-width="1"/>
+  <text x="120" y="172" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="middle">Signal</text>
+  <text x="120" y="192" font-size="11" fill="#5A5750" text-anchor="middle">hormone, stress</text>
+  <line x1="200" y1="176" x2="280" y2="176" stroke="#1A1A1A" stroke-width="1" marker-end="url(#arrow)"/>
+
+  <!-- Transcription factor (focal) -->
+  <rect x="280" y="140" width="200" height="72" rx="8" fill="#F6E6E1" stroke="#B4442E" stroke-width="1"/>
+  <text x="380" y="172" font-size="14" font-weight="600" fill="#B4442E" text-anchor="middle">Transcription factor</text>
+  <text x="380" y="192" font-size="11" fill="#5A5750" text-anchor="middle">switches genes on or off</text>
+  <line x1="480" y1="176" x2="560" y2="176" stroke="#B4442E" stroke-width="1" marker-end="url(#arrow-accent)"/>
+
+  <!-- DNA strip -->
+  <rect x="560" y="144" width="112" height="64" rx="8" fill="#FFFFFF" stroke="#C9C6BE" stroke-width="1"/>
+  <text x="616" y="172" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="middle">Enhancer</text>
+  <text x="616" y="190" font-size="11" fill="#5A5750" text-anchor="middle">turns up</text>
+
+  <rect x="688" y="144" width="112" height="64" rx="8" fill="#FFFFFF" stroke="#C9C6BE" stroke-width="1"/>
+  <text x="744" y="172" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="middle">Promoter</text>
+  <text x="744" y="190" font-size="11" fill="#5A5750" text-anchor="middle">copying starts</text>
+
+  <rect x="816" y="144" width="144" height="64" rx="8" fill="#FFFFFF" stroke="#C9C6BE" stroke-width="1"/>
+  <text x="888" y="181" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="middle">Target gene</text>
+
+  <!-- Gene to RNA -->
+  <line x1="888" y1="208" x2="888" y2="300" stroke="#1A1A1A" stroke-width="1" marker-end="url(#arrow)"/>
+  <text x="900" y="284" font-size="11" fill="#5A5750">copied</text>
+
+  <!-- RNA copy -->
+  <rect x="816" y="300" width="144" height="56" rx="8" fill="#FFFFFF" stroke="#C9C6BE" stroke-width="1"/>
+  <text x="888" y="324" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="middle">RNA copy</text>
+  <text x="888" y="342" font-size="11" fill="#5A5750" text-anchor="middle">temporary message</text>
+
+  <!-- Regulatory RNAs (turn down) -->
+  <rect x="560" y="300" width="176" height="56" rx="8" fill="#FFFFFF" stroke="#C9C6BE" stroke-width="1"/>
+  <text x="648" y="324" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="middle">Regulatory RNAs</text>
+  <text x="648" y="342" font-size="11" fill="#5A5750" text-anchor="middle">tune messages</text>
+  <line x1="736" y1="328" x2="812" y2="328" stroke="#1A1A1A" stroke-width="1"/>
+  <line x1="812" y1="320" x2="812" y2="336" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="776" y="320" font-size="11" fill="#5A5750" text-anchor="middle">turn down</text>
+
+  <!-- RNA to protein -->
+  <line x1="888" y1="356" x2="888" y2="396" stroke="#1A1A1A" stroke-width="1" marker-end="url(#arrow)"/>
+  <text x="900" y="382" font-size="11" fill="#5A5750">made into</text>
+
+  <!-- Protein -->
+  <rect x="816" y="396" width="144" height="56" rx="8" fill="#FFFFFF" stroke="#C9C6BE" stroke-width="1"/>
+  <text x="888" y="420" font-size="14" font-weight="600" fill="#1A1A1A" text-anchor="middle">Protein</text>
+  <text x="888" y="438" font-size="11" fill="#5A5750" text-anchor="middle">does the work</text>
+
+  <!-- Feedback -->
+  <path d="M816 424 H380 V212" fill="none" stroke="#1A1A1A" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="400" y="448" font-size="11" fill="#5A5750">Feedback: the new protein can help control its own regulators</text>
+
+  <!-- Caption -->
+  <text x="40" y="496" font-size="11" fill="#5A5750">Arrows show who acts on whom. The line ending in a bar means "turn down".</text>
+</svg>
