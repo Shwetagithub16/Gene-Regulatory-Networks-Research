@@ -16,9 +16,11 @@
 
 Gene regulatory networks (GRNs) are one of the most promising techniques for modeling and understanding biological processes. GRNs help to understand complex interactions involving genes. Regulator molecules control gene expression within these networks through interactions with each other and other substances in cells ([Ali and Alrashid, 2025](https://link.springer.com/article/10.1007/s10462-025-11257-z)).
 
+A gene is a segment of DNA that carries the instructions for making a molecule the cell needs. Most genes code for proteins, and some code for RNA molecules.
+
 A gene regulatory network shows which genes turn other genes on or off. Genes do this through the molecules they make, mostly proteins called transcription factors, which act like switches for other genes. Together, these on/off connections decide when, where and how much each gene is used.
 
-Every cell in your body carries the same DNA, but a liver cell and a neuron switch on very different sets of genes.
+Every cell in our body carries the same DNA, but a liver cell and a neuron switch on very different sets of genes and thats what make them function differently.
 
 ![Genes control each other through the proteins they make, and the result is drawn as a network of dots and arrows](figures/gene_regulatory_network.png)
 
@@ -26,7 +28,7 @@ Every cell in your body carries the same DNA, but a liver cell and a neuron swit
 
 ## Components
 
-The components fall into three groups: the parts (the nodes), the connections between them (the arrows), and the patterns that appear when you look at the whole network.
+The components fall into three groups: the parts (the nodes), the connections between them (the arrows), and the patterns that appear when we look at the whole network.
 
 ### The parts
 
