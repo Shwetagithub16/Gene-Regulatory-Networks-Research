@@ -71,7 +71,7 @@ We cannot see a gene regulatory network directly. The real network is inside the
 - **ATAC-seq** shows which regions of DNA are open and can be reached by transcription factors. An enzyme cuts and tags DNA mainly in open regions, and sequencing the tagged pieces maps those regions. It needs only a few hundred to tens of thousands of cells ([Buenrostro et al., 2013](https://greenleaf.stanford.edu/s/Buenrostro-Nature-methods-2013.pdf)).
 - **CRISPR switch-off experiments** turn one gene off and measure which other genes change. Perturb-seq combines this with single-cell RNA-seq, so that many genes can be switched off in one experiment, each in different cells. The first study tested transcription factors in about 200,000 cells ([Dixit et al., 2016](https://www.broadinstitute.org/files/publications/2017/04/Dixit%20et%20al_2016_Cell.pdf)), and a later study switched off every expressed gene across more than 2.5 million cells ([Replogle et al., 2022](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9380471/)).
 
-These experiments give direct evidence for individual links, but they are slow and costly to repeat for a whole network in every cell type and condition ([Sonawane et al., 2019](https://www.frontiersin.org/article/10.3389/fgene.2019.00294/full)). Their results are also used as an answer key to check the links predicted by computational methods ([Pratapa et al., 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7098173)).
+These experiments give direct evidence for individual links, but they are slow and costly to repeat for a whole network in every cell type and condition ([Sonawane et al., 2019](https://www.frontiersin.org/article/10.3389/fgene.2019.00294/full)).
 
 ### Computational methods
 
@@ -80,9 +80,10 @@ The computer methods start from measurements of gene activity, often in single c
 | Approach | Idea | Methods | Source |
 |---|---|---|---|
 | Correlation | Genes that rise and fall together may be linked | Pearson correlation, PPCOR | [Langfelder and Horvath, 2008](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2631488/) (WGCNA, a related correlation-based method); Kim, 2015, *Communications for Statistical Applications and Methods* (PPCOR) |
-| Tree-based and regression | Predict each gene's activity from all possible controllers and keep the ones that matter most | GENIE3 | [GENIE3 tutorial video](https://www.youtube.com/watch?v=_pLHtbIitJk) |
+| Tree-based and regression | Predict each gene's activity from all possible controllers and keep the ones that matter most | GENIE3 | [Huynh-Thu et al., 2010](https://doi.org/10.1371/journal.pone.0012776); [GENIE3 tutorial video](https://www.youtube.com/watch?v=_pLHtbIitJk) |
 | Deep learning | Neural networks learn patterns from very large datasets | DeepSEM, GRN-VAE, DeepIMAGER | [Hegde et al., 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12449054/) |
 | Graph neural networks | Learn from gene activity and the known network together, then predict missing links | GNNLink, GENELink | [Mao et al., 2023](https://doi.org/10.1093/bib/bbad414); [Chen and Liu, 2022](https://doi.org/10.1093/bioinformatics/btac559) |
+| Multi-omics | Combine gene activity with data on which DNA regions are open in the same cells, then link transcription factors to the regions and genes they control | SCENIC+, LINGER | [Bravo González-Blas et al., 2023](https://doi.org/10.1038/s41592-023-01938-4); [Yuan and Duren, 2024](https://doi.org/10.1038/s41587-024-02182-7) |
 
 ### Further reading
 
@@ -135,7 +136,6 @@ A healthy cell keeps the right genes on and the wrong ones off. Disease often st
 | Alzheimer's | Genes that keep brain cells healthy lose their normal control. |
 | Early aging | Chemical tags on the DNA change with age, so genes switch on and off at the wrong times. |
 
-Each condition has its own section below.
 
 ### Why the Whole Network Matters
 
