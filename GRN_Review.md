@@ -52,7 +52,7 @@ The components fall into three groups: the parts (the nodes), the connections be
 
 ### The patterns
 
-- **Feedback loops:** circuits where a gene ends up affecting itself. Negative feedback keeps levels steady, like a thermostat. Positive feedback locks a state in place, which helps a cell stay a liver cell, or helps a cancer cell stay in its growth state.
+- **Feedback loops:** circuits where a gene ends up affecting itself. Positive feedback locks a state in place, which helps a cell stay a liver cell, or helps a cancer cell stay in its growth state.
 - **Feed-forward loops:** A controls B, and both A and B control C. This acts like a filter, so the target responds only to steady signals and ignores brief noise.
 - **Hubs and master regulators:** a few transcription factors that control a very large number of genes. They sit at the top of a program, which makes them powerful drug targets.
 - **Modules:** groups of genes that work together on one job, such as inflammation, fat storage or cell division. Diseases often affect a whole module rather than a single gene.
@@ -159,3 +159,18 @@ In a disease, some genes are switched on or off when they should not be. A gene 
 
 ## Cancer
 
+**Differences between male and female colon cancer revealed by patient-specific networks** ([Lopes-Ramos et al., 2018](https://doi.org/10.1158/0008-5472.CAN-18-0454))
+
+Men have a higher risk of colon cancer and lower survival than women, but the molecular reasons are poorly understood. The authors studied tumors from 445 colon cancer patients in The Cancer Genome Atlas (TCGA), and checked their findings in 1,193 patients from five independent studies in the Gene Expression Omnibus (GEO).
+
+How they built and compared the networks:
+
+1. **A starting map of possible links.** They listed 661 transcription factors and, for each one, the genes whose promoter contains its DNA binding pattern (motif), taken from the CIS-BP database. This gives a first guess of which transcription factor may control which gene.
+2. **Adding teamwork between transcription factors.** They added known protein–protein interactions between these transcription factors, taken from the STRING database, because transcription factors often work together.
+3. **Combining everything with gene activity (PANDA).** The PANDA method combines the starting map, the protein–protein interactions and the patients' gene activity data. It adjusts the map step by step, passing information between these three sources until they agree. The result is a network in which each link from a transcription factor to a gene has a weight: the higher the weight, the more likely that regulation is.
+4. **One network per patient (LIONESS).** PANDA gives one network for the whole group of patients. The LIONESS method then estimates a separate network for each patient, by building the network with and without that patient and using the difference.
+5. **Measuring how strongly each gene is regulated.** For each gene in each patient's network, they added up the weights of all links coming into it from transcription factors. This "targeting score" shows how strongly the gene is controlled.
+6. **Comparing male and female patients.** They compared targeting scores between male and female patients, taking age, race and cancer stage into account, and then checked which biological pathways the differently regulated genes belong to.
+7. **Linking to survival.** For patients with stage III cancer, they split patients into two equal groups by how strongly the drug metabolism pathway was regulated, and compared survival between the groups.
+
+**Key results:** Comparing gene activity alone found differences only in genes on the sex chromosomes, but the patient networks showed that drug metabolism genes were more strongly regulated in female tumors, which was confirmed in the second dataset. In women treated with chemotherapy, stronger regulation of this pathway was linked to higher 10-year survival (89% compared with 61%), while no such effect was seen in men.
