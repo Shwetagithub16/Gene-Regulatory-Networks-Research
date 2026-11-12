@@ -7,7 +7,7 @@
 - [Datasets and Access](#datasets-and-access)
 - [Health Issues](#health-issues)
 - [Drug Discovery and Personalized Medicine](#drug-discovery-and-personalized-medicine)
-- [Cancer](#cancer)
+- [Cancer: Where Gene Regulatory Networks Are Already Established](#cancer-where-gene-regulatory-networks-are-already-established)
 
 
 ## Definition
@@ -157,7 +157,9 @@ In a disease, some genes are switched on or off when they should not be. A gene 
 
 - **Why treatment differs between people.** People with the same disease can respond differently to a drug because their gene interactions differ, owing to their genes, environment and the mix of cell types involved. One review proposes building personal, cell-type-specific regulatory networks to deal with this. It is a proposal, and not a proven clinical result ([van der Wijst et al., 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6299585/)).
 
-## Cancer
+## Cancer: Where Gene Regulatory Networks Are Already Established
+
+Included as a worked example. Cancer is where gene regulatory networks are most developed, with patient-specific networks, established databases and clinical outcomes attached. One such example is colon cancer.
 
 **Differences between male and female colon cancer revealed by patient-specific networks** ([Lopes-Ramos et al., 2018](https://doi.org/10.1158/0008-5472.CAN-18-0454))
 
@@ -174,3 +176,4 @@ How they built and compared the networks:
 7. **Linking to survival.** For patients with stage III cancer, they split patients into two equal groups by how strongly the drug metabolism pathway was regulated, and compared survival between the groups.
 
 **Key results:** Comparing gene activity alone found differences only in genes on the sex chromosomes, but the patient networks showed that drug metabolism genes were more strongly regulated in female tumors, which was confirmed in the second dataset. In women treated with chemotherapy, stronger regulation of this pathway was linked to higher 10-year survival (89% compared with 61%), while no such effect was seen in men.
+
